@@ -70,6 +70,17 @@ This presentation summarizes the concepts learned, tools explored, practical exe
 - **Physical Design & Global Routing:** Routing stages and implementation evidence.
 - **Static Timing Analysis (STA):** Multi-corner timing analysis using OpenSTA and SKY130 timing libraries.
 
+## 🔗 Other Technical Projects
+
+### VLSI Workshop – RTL Design and Physical Design
+
+A hands-on VLSI workshop repository documenting practical learning
+and implementation activities related to RTL design, synthesis,
+and physical design using industry-relevant EDA tools.
+
+- **Repository:** [https://github.com/Rohithreddy06728/low-power-adaptive-clock-gating]
+- **Domain:** VLSI Design and Physical Design
+- **Tools:** Verilog, Icarus Verilog, GTKWave, Yosys, OpenLANE, and other EDA tools.
 ### ▶️ Watch the Presentation
 
 [**Watch VLSI Final Presentation on Google Drive**](https://drive.google.com/file/d/1AfxhqNvv9wMCILwlMMuLFzzNfdfdoDyb/view?usp=sharing)
